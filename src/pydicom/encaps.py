@@ -733,7 +733,7 @@ class _BufferedItem:
         return bytes(out)
 
 
-class EncapsulatedBuffer(BufferedIOBase):
+class EncapsulatedBuffer():
     """Convenience class for managing the encapsulation of one or more buffers
     containing compressed *Pixel Data*.
 
